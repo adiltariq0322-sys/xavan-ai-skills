@@ -1,10 +1,23 @@
-# Xavan AI Skills
+<p align="center"><img src="assets/logo.svg" alt="Xavan Solutions logo" width="640"></p>
 
-Custom AI agent skills by **Adil Tariq — Xavan Solutions** (https://xavansolutions.com).
-Practical playbooks for AI receptionists, automation, SEO, video and sales — built from real client work.
+# Xavan AI Skills — AI Agents, Automation, SEO, Sales & Video Playbooks
 
-**61 skills** in 6 categories.
+![Skills](https://img.shields.io/badge/skills-61-d4af37) ![AI Agents](https://img.shields.io/badge/AI-agents-black) ![Automation](https://img.shields.io/badge/automation-n8n-black) ![SEO](https://img.shields.io/badge/SEO-AEO%2FGEO-black)
 
+Custom AI agent skills by **Adil Tariq — [Xavan Solutions](https://xavansolutions.com)** · [Clutch profile](https://clutch.co/profile/xavan-solutions)
+
+Practical, production-tested playbooks for **AI receptionists, AI chat agents, business automation, AI SEO / AEO / GEO, cold-email sales outreach, video editing, Flutter mobile apps, AWS cloud computing and data analytics** — built from real client work for businesses in the USA, Canada, Australia and worldwide.
+
+**Keywords:** ai-agents, claude-skills, ai-automation, ai-receptionist, chatbots, sales outreach, cold email, seo, aeo, geo, video-editing, capcut, flutter, aws, data-analytics, power-bi, n8n
+
+## Table of Contents
+- [Sales & Outreach](#sales--outreach)
+- [SEO & Marketing](#seo--marketing)
+- [Video & Creative](#video--creative)
+- [Development](#development)
+- [Design](#design)
+- [Operations](#operations)
+- [About Xavan Solutions](#about-xavan-solutions)
 
 ## Sales & Outreach
 
@@ -85,3 +98,9 @@ Practical playbooks for AI receptionists, automation, SEO, video and sales — b
 - [Recovered skill notes](recovered-skill-notes/SKILL.md) — `recovered-skill-notes`
 - [Verify a Site Change Live](verify_site_change_live/SKILL.md) — `verify_site_change_live`
 
+
+## About Xavan Solutions
+Xavan Solutions is a growing AI agency founded by Adil Tariq, building AI receptionists, chat agents, business websites and automation for distinguished businesses.
+- Website: https://xavansolutions.com
+- Clutch: https://clutch.co/profile/xavan-solutions
+- Demo: https://xavansolutions.com/demo

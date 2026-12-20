@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640">
+<rect width="1280" height="640" fill="#0a0a0a"/>
+<g fill="none" stroke="#d4af37" stroke-width="46" stroke-linecap="round">
+<path d="M440 170 L640 470"/>
+<path d="M840 170 L640 470" stroke="#f5d67b"/>
+<path d="M440 470 L640 170" opacity="0.85"/>
+<path d="M840 470 L640 170" opacity="0.6"/>
+</g>
+<text x="640" y="560" text-anchor="middle" font-family="Georgia,serif" font-size="54" fill="#ffffff" letter-spacing="8">XAVAN SOLUTIONS</text>
+</svg>
